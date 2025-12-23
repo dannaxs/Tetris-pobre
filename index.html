@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Tetris para Pobres</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="score">PUNTOS: 0</div>
+        <canvas id="tetris" width="240" height="400"></canvas>
+        
+        <div class="controls">
+            <button class="btn" onclick="playerMove(-1)">◀</button>
+            <button class="btn" onclick="playerRotate()">↻</button>
+            <button class="btn" onclick="playerMove(1)">▶</button>
+            <button class="btn btn-down" onclick="playerDrop()">▼</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
